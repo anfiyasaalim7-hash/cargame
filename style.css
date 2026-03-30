@@ -1,0 +1,17 @@
+body { margin: 0; background: #222; overflow: hidden; font-family: sans-serif; }
+
+.game-container { position: relative; height: 100vh; width: 100vw; display: flex; justify-content: center; align-items: center; }
+
+.game-area { width: 400px; height: 100vh; background: #333; position: relative; overflow: hidden; border-left: 5px solid white; border-right: 5px solid white; }
+
+/* Road Lines Animation */
+.lines { width: 10px; height: 100px; background: white; position: absolute; left: 195px; }
+
+/* Car Style */
+.car, .enemy { width: 50px; height: 80px; position: absolute; border-radius: 10px; bottom: 100px; }
+.car { background: red; box-shadow: 0 0 20px red; }
+.enemy { background: blue; box-shadow: 0 0 15px blue; }
+
+.score { position: absolute; top: 20px; left: 20px; color: white; font-size: 2rem; background: rgba(0,0,0,0.5); padding: 10px; border-radius: 10px; }
+
+.start-screen { position: absolute; color: white; text-align: center; background: rgba(0,0,0,0.8); width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: center; cursor: pointer; z-index: 10; }
